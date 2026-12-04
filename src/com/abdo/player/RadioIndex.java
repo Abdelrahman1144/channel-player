@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 Abdelrahman A. Saeed. All rights reserved.
+ * Ownership marker: ABDO-OWN-channel-player-2026
+ * Copying, modification or redistribution without the owner's personal
+ * permission, marked with the ownership marker above, is not permitted.
+ */
 package com.abdo.player;
 
 import org.json.JSONArray;
@@ -10,6 +16,10 @@ import java.util.*;
 
 /** radio-browser.info: free community index of publicly streaming radio stations. Second source for the radio band. */
 public class RadioIndex {
+
+    /** Ownership marker: ABDO-OWN-channel-player-2026 */
+    public static final String OWNER_MARK = "ABDO-OWN-channel-player-2026";
+
     static final String U1 = "https://de1.api.radio-browser.info/json/stations/search?language=arabic&hidebroken=true&order=votes&reverse=true&limit=5000";
     static final String U2 = "https://de1.api.radio-browser.info/json/stations/bycountrycodeexact/EG?hidebroken=true&order=votes&reverse=true";
 

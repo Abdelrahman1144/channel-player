@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 Abdelrahman A. Saeed. All rights reserved.
+ * Ownership marker: ABDO-OWN-channel-player-2026
+ * Copying, modification or redistribution without the owner's personal
+ * permission, marked with the ownership marker above, is not permitted.
+ */
 package com.abdo.player;
 
 import android.app.Activity;
@@ -19,6 +25,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class MainActivity extends Activity {
+
+    /** Ownership marker: ABDO-OWN-channel-player-2026 */
+    public static final String OWNER_MARK = "ABDO-OWN-channel-player-2026";
+
     static final int BG = 0xFF11161C, BG2 = 0xFF131B22, PUR = 0xFF13AB9C, PUR_D = 0xFF0F8378,
         TXT = 0xFFF2FBFA, MUT = 0xFFA6C4C4, GREY = 0xFF5E7A7C, GRN = 0xFF43C98A, CARD = 0xFF1A232C, PUR_L2 = 0xFF49D7C6;
 

@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 Abdelrahman A. Saeed. All rights reserved.
+ * Ownership marker: ABDO-OWN-channel-player-2026
+ * Copying, modification or redistribution without the owner's personal
+ * permission, marked with the ownership marker above, is not permitted.
+ */
 package com.abdo.player;
 
 import java.util.HashMap;
@@ -7,6 +13,10 @@ import java.util.Set;
 
 /** Fuzzy channel-name matching against the iptv-org playlist (Latin names). */
 public class Match {
+
+    /** Ownership marker: ABDO-OWN-channel-player-2026 */
+    public static final String OWNER_MARK = "ABDO-OWN-channel-player-2026";
+
 
     static final Map<String, String> WORD = new HashMap<>();
     static final Map<String, String> ALIAS = new HashMap<>();

@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 Abdelrahman A. Saeed. All rights reserved.
+ * Ownership marker: ABDO-OWN-channel-player-2026
+ * Copying, modification or redistribution without the owner's personal
+ * permission, marked with the ownership marker above, is not permitted.
+ */
 package com.abdo.player;
 
 import com.abdo.sunedit.Chmax;
@@ -12,6 +18,10 @@ import java.util.List;
 
 /** One channel in the player list. Built from any supported file model. */
 public class Chan {
+
+    /** Ownership marker: ABDO-OWN-channel-player-2026 */
+    public static final String OWNER_MARK = "ABDO-OWN-channel-player-2026";
+
     public String name = "";
     public int num;            // 1-based receiver-style number inside its band (TV / radio)
     public String sat = "";    // satellite name, empty when unknown

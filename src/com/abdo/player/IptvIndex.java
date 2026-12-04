@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 Abdelrahman A. Saeed. All rights reserved.
+ * Ownership marker: ABDO-OWN-channel-player-2026
+ * Copying, modification or redistribution without the owner's personal
+ * permission, marked with the ownership marker above, is not permitted.
+ */
 package com.abdo.player;
 
 import java.io.*;
@@ -7,6 +13,10 @@ import java.util.*;
 
 /** iptv-org public playlist: download once, cache on disk, fuzzy-match channel names. */
 public class IptvIndex {
+
+    /** Ownership marker: ABDO-OWN-channel-player-2026 */
+    public static final String OWNER_MARK = "ABDO-OWN-channel-player-2026";
+
     // Legitimately free public stream lists only (verified research): iptv-org community index,
     // TDTChannels (public FTA broadcasts). No scraped restreams, no paid-channel pirate lists.
     public static final String[][] SOURCES = {
